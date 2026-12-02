@@ -2,7 +2,7 @@
 
 # Keep builder/runtime on the same Debian release for glibc compatibility.
 # Digests were verified against the official Docker registry on 2026-10-24.
-FROM rust:1.99.1-trixie@sha256:931c2c0531a8b143e044f0f3914dfe802f15bb3d1955f0b657e9359327ac2ffc AS build
+FROM rust:1.100.0-trixie@sha256:e84068000361bf3d4a5ba2b7647f62893528b1eb9f847d7a23b493f5ce8ea254 AS build
 WORKDIR /build
 RUN apt-get update \
     && apt-get install --no-install-recommends -y ca-certificates cmake pkg-config curl jq \
